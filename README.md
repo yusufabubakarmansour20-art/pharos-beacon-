@@ -22,3 +22,15 @@ Explorer: https://atlantic.pharosscan.xyz/address/0x46aF1fe361197b7Fa8459D62419b
 ## Source
 
 The Solidity contract is in `contracts/BeaconVault.sol`.
+## Run the read-only dashboard
+
+Requires Node.js 18 or later and an internet connection.
+
+1. Download the repository files.
+2. Open a terminal in the project folder.
+3. Run `node server.cjs`.
+4. Open http://localhost:3000 in a browser.
+
+The dashboard reads the deployed contract on Pharos Atlantic Testnet.
+It does not sign transactions or perform gasless actions yet.
+No private key is required.
