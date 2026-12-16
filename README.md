@@ -34,3 +34,15 @@ Requires Node.js 18 or later and an internet connection.
 The dashboard reads the deployed contract on Pharos Atlantic Testnet.
 It does not sign transactions or perform gasless actions yet.
 No private key is required.
+## Preview an agent check-in
+
+Run:
+
+    node checkin-preview.cjs
+
+This performs a read-only simulation of `checkIn()` against the
+deployed testnet contract. It sends no transaction and needs no
+private key.
+
+A successful simulation does not prove account ownership or
+sponsorship, and does not guarantee that a later transaction succeeds.
